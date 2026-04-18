@@ -11152,3 +11152,76 @@ Exception: Connection.init: Connection closed while reading from the driver
 2026-04-19 02:00:21 [ERROR] werkzeug: 66.132.186.177 - - [19/Apr/2026 02:00:21] code 400, message Bad request version ('À\x14À')
 2026-04-19 02:00:21 [INFO] werkzeug: 66.132.186.177 - - [19/Apr/2026 02:00:21] "[31m[1m\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x972ÈþH(üãC\x1d©Îsÿ\x8c\x0e\x13(µgæh\x88\x1f¶\x7fs*\x08F6\x89 ÅjV\x8fHn\x0bø\x1dzDÆf¼\x94mÆÔ||Ý}¢Í7y\x83¨ù=/¥\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À[0m" 400 -
 2026-04-19 02:00:22 [INFO] werkzeug: 66.132.186.177 - - [19/Apr/2026 02:00:22] "[33mGET /login HTTP/1.1[0m" 404 -
+2026-04-19 02:10:48 [INFO] __main__: --- パイプライン実行開始 (cycle=9) ---
+2026-04-19 02:10:48 [INFO] src.mail.imap_reader: メール取得開始 [IMAP] (account=zeushera00001@gmail.com, folder=INBOX)
+2026-04-19 02:10:48 [INFO] src.mail.imap_reader: IMAP接続: imap.gmail.com:993 (user=zeushera00001@gmail.com)
+2026-04-19 02:10:49 [INFO] src.mail.imap_reader: IMAPフォルダ選択: INBOX
+2026-04-19 02:10:50 [ERROR] __main__: メール取得エラー: IMAPメール取得エラー: no such table: messages
+2026-04-19 02:10:50 [ERROR] __main__: メール解析エラー: no such table: messages
+2026-04-19 02:10:50 [ERROR] __main__: 自家在庫照合エラー: no such table: self_stock
+2026-04-19 02:10:51 [ERROR] asyncio: Task exception was never retrieved
+future: <Task finished name='Task-5113' coro=<Connection.run.<locals>.init() done, defined at C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py:309> exception=Exception('Connection.init: Connection closed while reading from the driver')>
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 310, in init
+    self.playwright_future.set_result(await self._root_object.initialize())
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 251, in initialize
+    await self._channel.send(
+    ...<5 lines>...
+    )
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+Exception: Connection.init: Connection closed while reading from the driver
+2026-04-19 02:10:51 [ERROR] asyncio: Task exception was never retrieved
+future: <Task finished name='Task-6256' coro=<Connection.run.<locals>.init() done, defined at C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py:309> exception=Exception('Connection.init: Connection closed while reading from the driver')>
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 310, in init
+    self.playwright_future.set_result(await self._root_object.initialize())
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 251, in initialize
+    await self._channel.send(
+    ...<5 lines>...
+    )
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+Exception: Connection.init: Connection closed while reading from the driver
+2026-04-19 02:10:51 [ERROR] asyncio: Task exception was never retrieved
+future: <Task finished name='Task-7417' coro=<Connection.run.<locals>.init() done, defined at C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py:309> exception=Exception('Connection.init: Connection closed while reading from the driver')>
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 310, in init
+    self.playwright_future.set_result(await self._root_object.initialize())
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 251, in initialize
+    await self._channel.send(
+    ...<5 lines>...
+    )
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+Exception: Connection.init: Connection closed while reading from the driver
+2026-04-19 02:11:17 [ERROR] __main__: URL指定型CSV読込エラー: no such table: url_csv_entries
+2026-04-19 02:11:17 [ERROR] __main__: スクレイピングエラー: no such table: order_items
+2026-04-19 02:11:17 [ERROR] __main__: 振り分けエラー: no such table: suppliers
+2026-04-19 02:11:17 [ERROR] __main__: 保留処理エラー: no such table: order_items
+2026-04-19 02:11:17 [ERROR] __main__: 再スクレイピングエラー: no such table: hold_buckets
+2026-04-19 02:11:17 [ERROR] __main__: 自動メールエラー: no such table: order_items
+2026-04-19 02:11:17 [ERROR] __main__: Excel出力エラー: no such table: suppliers
+2026-04-19 02:11:17 [WARNING] __main__: --- パイプライン完了 (cycle=9) --- メール=0, 解析=0, スクレイピング=0, 振分=0, 送信=0 [警告: 10件のエラー]
+2026-04-19 02:11:18 [INFO] __main__: 次回実行まで 1800秒 待機 (Ctrl+C で停止)

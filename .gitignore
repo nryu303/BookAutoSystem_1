@@ -21,6 +21,13 @@ data/html_snapshots/
 data/.main.lock
 data/.scraping.lock
 
+# SQLite DB（巨大化するため除外）
+data/db/*.db
+data/db/*.db-journal
+data/db/*.db-wal
+data/db/*.db-shm
+!data/db/.gitkeep
+
 # IDE / OS metadata
 .vscode/
 .idea/

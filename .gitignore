@@ -1,0 +1,31 @@
+# Python runtime
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# PyInstaller output
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# ユーザー指定の除外対象
+data/screenshots/
+data/html_snapshots/
+
+# 実行時ロック
+data/.main.lock
+data/.scraping.lock
+
+# IDE / OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
